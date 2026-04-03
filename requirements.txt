@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+asgiref
+httpx
+python-dotenv
+sqlalchemy[asyncio]
+asyncpg
+alembic
+redis
+celery
+pydantic-settings
+together
